@@ -1,0 +1,1 @@
+The STRoLL project is funded by the Czech Science Foundation under the code 17-27006Y.
