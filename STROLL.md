@@ -8,7 +8,7 @@ The project has three main objectives: Development of **spatio-temporal represen
 
 ####Previous work
 
-The STRoLL project will build upon the previous research aimed at robust visual navigation in environments that exhibit environment changes (see [GRIEF](https://github.com/gestom/grief), of [SurfNav](http://labe.felk.cvut.cz/~tkrajnik/articles/FiRo.pdf) and the concept of Frequency Map Enhancement [FreMEn](http://fremen.uk) developed in the [STRANDS](http://strands-project.eu) project.
+The STRoLL project will build upon the previous research aimed at robust visual navigation in environments that exhibit environment changes (see [GRIEF](https://github.com/gestom/grief), of [SurfNav](http://labe.felk.cvut.cz/~tkrajnik/articles/FiRo.pdf)) and the concept of Frequency Map Enhancement [FreMEn](http://fremen.uk) developed in the [STRANDS](http://strands-project.eu) project.
 
 ####Active tasks
 * Establishing web presence
