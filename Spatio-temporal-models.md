@@ -1,3 +1,0 @@
-### Spatio-temporal models
-
-####Concept
