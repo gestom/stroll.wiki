@@ -14,6 +14,13 @@ The project has three main objectives:
 
 The STRoLL project will build upon the previous research aimed at robust visual navigation in environments that exhibit environment changes (see [GRIEF](https://github.com/gestom/grief), of [SurfNav](http://labe.felk.cvut.cz/~tkrajnik/articles/FiRo.pdf) and the concept of Frequency Map Enhancement [FreMEn](http://fremen.uk) developed in the [STRANDS](http://strands-project.eu) project.
 
-####Scientist-in-chief
-Tomas Krajnik,
-http://labe.felk.cvut.cz/~tkrajnik
+####Active tasks
+* Establishing web presence
+* Data collection preparations
+* Kick off meeting during April 2017
+
+####Project team
+1. Dr. Tomas Krajnik, scientist-in-chief, <http://labe.felk.cvut.cz/~tkrajnik>
+2. Tomas Vintr, data mining for inference of spatio-temporal representations.
+3. PhD student_0, computer-vision methods robust to environment changes
+4. PhD student_1, feature-based spatio-temporal exploration methods
