@@ -20,7 +20,7 @@ The STRoLL project will build upon the previous research aimed at robust visual 
 * Kick off meeting during April 2017
 
 ####Project team
-1. Dr. Tomas Krajnik, scientist-in-chief, <http://labe.felk.cvut.cz/~tkrajnik>
-2. Tomas Vintr, data mining for inference of spatio-temporal representations.
-3. PhD student_0, computer-vision methods robust to environment changes
-4. PhD student_1, feature-based spatio-temporal exploration methods
+* Dr. Tomas Krajnik, scientist-in-chief, <http://labe.felk.cvut.cz/~tkrajnik>
+* Tomas Vintr, data mining for inference of spatio-temporal representations.
+* PhD student_0, computer-vision methods robust to environment changes
+* PhD student_1, feature-based spatio-temporal exploration methods
