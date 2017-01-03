@@ -1,4 +1,4 @@
-##Spatio Temporal Representations for Life-Long Mobile Robot Navigation 
+###Spatio Temporal Representations for Life-Long Mobile Robot Navigation 
 
 STRoLL is a research project aimed to create affordable robots capable of reliable long-term operation in outdoor, naturally-changing environments. In the end of this 3-year project, our robots will be able to understand the natural processes that change the environment appearance over time and use this knowledge to improve their ability to self-localise and navigate using only off-the-shelf, inexpensive sensors.
 
