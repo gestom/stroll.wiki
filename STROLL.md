@@ -4,11 +4,7 @@ STRoLL is a research project aimed to create affordable robots capable of reliab
 
 ####Main objectives
 
-The project has three main objectives:
-
-1. Development of spatio-temporal representations that will allow mobile robots to learn from their experience and understand the naturally-occurring changes in their environment.
-1. Development of the visual navigation, localization and mapping methods that will create, update and exploit the spatio-temporal models so that the robot will be capable of long-term autonomous navigation
-1. Exhaustive dataset collection that will allow to benchmark the spatio-temporal models and navigation methods at the given testing sites throughout the entire project duration.
+The project has three main objectives: Development of **spatio-temporal representations** that will allow mobile robots to learn from their experience and understand the naturally-occurring changes in their environment. Development of the **visual navigation, localization and mapping methods** that will create, update and exploit the spatio-temporal models so that the robot will be capable of long-term autonomous navigation. Exhaustive **dataset collection** that will allow to benchmark the spatio-temporal models and navigation methods at the given testing sites throughout the entire project duration.
 
 ####Previous work
 
